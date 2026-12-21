@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Silly Point · The daily cricket map game</title>
+  <meta name="description" content="Five famous cricket moments a day. Tap the map where each one happened, score up to 1,000 and share it with your group chat. Free, no sign-up." />
+  <meta name="theme-color" content="#F4EFE4" />
+  <link rel="canonical" href="%VITE_SITE_URL%/" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Silly Point · The daily cricket map game" />
+  <meta property="og:description" content="Five cricket moments. Tap where they happened. New round every day." />
+  <meta property="og:image" content="%VITE_SITE_URL%/og.png" />
+  <meta property="og:url" content="%VITE_SITE_URL%/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Silly Point","applicationCategory":"GameApplication","operatingSystem":"Any","description":"A free daily cricket geography game: five famous cricket moments, tap where each happened on the map.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+  <div id="map" aria-hidden="true"></div>
+  <div id="app"></div>
+  <noscript><p style="padding:24px;font-family:system-ui">Silly Point needs JavaScript to draw the map.</p></noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

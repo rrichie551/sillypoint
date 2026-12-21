@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "a001",
+    "clue": "1975: Clive Lloyd hits a century as West Indies beat Australia in the very first men's World Cup final.",
+    "answer": "Lord's, London, England",
+    "venue": "Lord's",
+    "city": "London",
+    "country": "England",
+    "lat": 51.5294,
+    "lon": -0.1727,
+    "year": 1975,
+    "fact": "West Indies made 291/8 in 60 overs and won by 17 runs, with a young Viv Richards running out three Australians.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "first",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1975_Cricket_World_Cup_final"
+  },
+  {
+    "id": "a002",
+    "clue": "1983: Kapil Dev's India defend just 183 to stun two-time champions West Indies in the World Cup final.",
+    "answer": "Lord's, London, England",
+    "venue": "Lord's",
+    "city": "London",
+    "country": "England",
+    "lat": 51.5294,
+    "lon": -0.1727,
+    "year": 1983,
+    "fact": "India bowled West Indies out for 140 to win by 43 runs, and Mohinder Amarnath was named man of the match for 26 runs and 3 wickets.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final"
+  },
+  {
+    "id": "a003",
+    "clue": "2002 NatWest final: India chase 326 to beat England, and captain Sourav Ganguly waves his shirt from the balcony.",
+    "answer": "Lord's, London, England",
+    "venue": "Lord's",
+    "city": "London",
+    "country": "England",
+    "lat": 51.5294,
+    "lon": -0.1727,
+    "year": 2002,
+    "fact": "India got home by 2 wickets with three balls to spare after England had posted 325/5, built on Nasser Hussain's first ODI hundred.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2002_NatWest_Series"
+  },
+  {
+    "id": "a004",
+    "clue": "1972: Australian swing bowler Bob Massie takes 16 wickets on his Test debut to square the Ashes series.",
+    "answer": "Lord's, London, England",
+    "venue": "Lord's",
+    "city": "London",
+    "country": "England",
+    "lat": 51.5294,
+    "lon": -0.1727,
+    "year": 1972,
+    "fact": "Massie took 8/84 and 8/53, for 16/137, the best match figures on Test debut at the time; Narendra Hirwani beat it by one run in 1988.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bob_Massie"
+  },
+  {
+    "id": "a005",
+    "clue": "1956: Off-spinner Jim Laker takes 19 of the 20 Australian wickets in a single Ashes Test.",
+    "answer": "Old Trafford, Manchester, England",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "country": "England",
+    "lat": 53.4564,
+    "lon": -2.2864,
+    "year": 1956,
+    "fact": "Laker took 9/37 and then 10/53 for match figures of 19/90; Wisden called it 'Laker's Match', and Tony Lock took the only other wicket.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jim_Laker"
+  },
+  {
+    "id": "a006",
+    "clue": "1993: With his very first ball in an Ashes Test, Shane Warne bowls Mike Gatting with the 'Ball of the Century'.",
+    "answer": "Old Trafford, Manchester, England",
+    "venue": "Old Trafford",
+    "city": "Manchester",
+    "country": "England",
+    "lat": 53.4564,
+    "lon": -2.2864,
+    "year": 1993,
+    "fact": "The leg-break drifted, pitched outside leg stump and spun past Gatting's bat to clip off stump; Graham Gooch called it the perfect ball.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "bowling"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ball_of_the_Century"
+  },
+  {
+    "id": "a007",
+    "clue": "1981: Ian Botham smashes 149 not out after England follow on, then Bob Willis takes 8/43 to win the Ashes Test.",
+    "answer": "Headingley, Leeds, England",
+    "venue": "Headingley",
+    "city": "Leeds",
+    "country": "England",
+    "lat": 53.8177,
+    "lon": -1.582,
+    "year": 1981,
+    "fact": "Australia, chasing just 130, were bowled out for 111, making England only the second side ever to win a Test after following on.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1981_Ashes_series"
+  },
+  {
+    "id": "a008",
+    "clue": "1994: Brian Lara, batting for Warwickshire against Durham, makes 501 not out, the highest first-class score ever.",
+    "answer": "Edgbaston, Birmingham, England",
+    "venue": "Edgbaston",
+    "city": "Birmingham",
+    "country": "England",
+    "lat": 52.4558,
+    "lon": -1.9025,
+    "year": 1994,
+    "fact": "Lara's 501* came only weeks after his Test-record 375 in Antigua, and it still stands as the highest individual score in first-class cricket.",
+    "difficulty": 2,
+    "tags": [
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edgbaston_Cricket_Ground"
+  },
+  {
+    "id": "a009",
+    "clue": "1999: Australia and South Africa both finish on 213 in a tied World Cup semi-final, and Australia go through.",
+    "answer": "Edgbaston, Birmingham, England",
+    "venue": "Edgbaston",
+    "city": "Birmingham",
+    "country": "England",
+    "lat": 52.4558,
+    "lon": -1.9025,
+    "year": 1999,
+    "fact": "Australia reached the final because they had beaten South Africa in their Super Six game, and they went on to beat Pakistan at Lord's.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1999_Cricket_World_Cup"
+  },
+  {
+    "id": "a010",
+    "clue": "1948: In his last Test innings Don Bradman is bowled second ball for a duck, ending with an average of 99.94.",
+    "answer": "The Oval, London, England",
+    "venue": "The Oval",
+    "city": "London",
+    "country": "England",
+    "lat": 51.4836,
+    "lon": -0.115,
+    "year": 1948,
+    "fact": "Bradman needed only four runs to retire with a Test average of 100, but Eric Hollies beat him with a googly between bat and pad.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Don_Bradman"
+  },
+  {
+    "id": "a011",
+    "clue": "1954: Fazal Mahmood takes 12 wickets as Pakistan win a Test in England on their very first tour there.",
+    "answer": "The Oval, London, England",
+    "venue": "The Oval",
+    "city": "London",
+    "country": "England",
+    "lat": 51.4836,
+    "lon": -0.115,
+    "year": 1954,
+    "fact": "Pakistan won by 24 runs to level the series 1-1; it was the first time any country won a Test in England on its debut tour.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first",
+      "bowling"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fazal_Mahmood"
+  },
+  {
+    "id": "a012",
+    "clue": "1983 World Cup: Kapil Dev walks in at 17/5 against Zimbabwe and hits 175 not out to rescue India.",
+    "answer": "Nevill Ground, Tunbridge Wells, England",
+    "venue": "Nevill Ground",
+    "city": "Tunbridge Wells",
+    "country": "England",
+    "lat": 51.122,
+    "lon": 0.268,
+    "year": 1983,
+    "fact": "India won by 31 runs, and Kapil's 126-run ninth-wicket stand with Syed Kirmani stayed a World Cup record for 27 years.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nevill_Ground"
+  },
+  {
+    "id": "a013",
+    "clue": "1968: Garry Sobers, captaining Nottinghamshire, hits Glamorgan's Malcolm Nash for six sixes in one over.",
+    "answer": "St Helen's, Swansea, Wales",
+    "venue": "St Helen's",
+    "city": "Swansea",
+    "country": "Wales",
+    "lat": 51.6125,
+    "lon": -3.9656,
+    "year": 1968,
+    "fact": "It was the first time six sixes in an over had been hit in first-class cricket; a ball sold as the one from that over later proved doubtful.",
+    "difficulty": 2,
+    "tags": [
+      "batting",
+      "record",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Malcolm_Nash"
+  },
+  {
+    "id": "a014",
+    "clue": "1877: Australia meet England in the first-ever Test match, and Charles Bannerman scores the first Test century.",
+    "answer": "Melbourne Cricket Ground, Melbourne, Australia",
+    "venue": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.82,
+    "lon": 144.9833,
+    "year": 1877,
+    "fact": "Bannerman faced the first ball and scored the first run in Test cricket; his 165 was over two-thirds of Australia's 245, and they won by 45 runs.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Charles_Bannerman"
+  },
+  {
+    "id": "a015",
+    "clue": "1971: Rain wrecks an Ashes Test, so Australia and England play a one-day game instead: the first ODI.",
+    "answer": "Melbourne Cricket Ground, Melbourne, Australia",
+    "venue": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.82,
+    "lon": 144.9833,
+    "year": 1971,
+    "fact": "The sides played 40 eight-ball overs each, and Australia won by five wickets, starting the one-day international era.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/One_Day_International"
+  },
+  {
+    "id": "a016",
+    "clue": "1992: Imran Khan's Pakistan beat England in the World Cup final in front of a giant crowd.",
+    "answer": "Melbourne Cricket Ground, Melbourne, Australia",
+    "venue": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.82,
+    "lon": 144.9833,
+    "year": 1992,
+    "fact": "Pakistan won by 22 runs before 87,182 fans; Wasim Akram broke the chase by removing Allan Lamb and Chris Lewis with successive balls.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1992_Cricket_World_Cup_final"
+  },
+  {
+    "id": "a017",
+    "clue": "Boxing Day 2006: Shane Warne bowls Andrew Strauss to become the first bowler to take 700 Test wickets.",
+    "answer": "Melbourne Cricket Ground, Melbourne, Australia",
+    "venue": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "lat": -37.82,
+    "lon": 144.9833,
+    "year": 2006,
+    "fact": "Warne's only Test hat-trick also came on this ground, on Boxing Day during the 1994-95 Ashes.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shane_Warne"
+  },
+  {
+    "id": "a018",
+    "clue": "1960: Richie Benaud's Australia and Frank Worrell's West Indies play out the first tied Test in history.",
+    "answer": "The Gabba, Brisbane, Australia",
+    "venue": "The Gabba",
+    "city": "Brisbane",
+    "country": "Australia",
+    "lat": -27.4858,
+    "lon": 153.0381,
+    "year": 1960,
+    "fact": "The tie came when Joe Solomon's throw hit the stumps and ran out Ian Meckiff by a few inches as he went for a third run.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "first",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tied_Test"
+  },
+  {
+    "id": "a019",
+    "clue": "October 2003: Matthew Hayden hammers 380 against Zimbabwe to take the Test record off Brian Lara.",
+    "answer": "WACA Ground, Perth, Australia",
+    "venue": "WACA Ground",
+    "city": "Perth",
+    "country": "Australia",
+    "lat": -31.9599,
+    "lon": 115.8795,
+    "year": 2003,
+    "fact": "Australia declared on 735/6, the highest Test total at the ground; Brian Lara took the record back with 400 not out in 2004.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/WACA_Ground"
+  },
+  {
+    "id": "a020",
+    "clue": "1929-30 season: Don Bradman makes 452 not out in a Sheffield Shield match against Queensland.",
+    "answer": "Sydney Cricket Ground, Sydney, Australia",
+    "venue": "Sydney Cricket Ground",
+    "city": "Sydney",
+    "country": "Australia",
+    "lat": -33.8917,
+    "lon": 151.2247,
+    "year": 1930,
+    "fact": "The 452 not out took Bradman just 415 minutes and remained the highest first-class score of his career.",
+    "difficulty": 3,
+    "tags": [
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Don_Bradman"
+  },
+  {
+    "id": "a021",
+    "clue": "January 1993: Brian Lara turns his maiden Test century into a dazzling 277 against Australia.",
+    "answer": "Sydney Cricket Ground, Sydney, Australia",
+    "venue": "Sydney Cricket Ground",
+    "city": "Sydney",
+    "country": "Australia",
+    "lat": -33.8917,
+    "lon": 151.2247,
+    "year": 1993,
+    "fact": "Lara's first Test hundred was a huge one; a year later he set the Test record with 375 against England.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+  },
+  {
+    "id": "a022",
+    "clue": "December 2003: Rahul Dravid scores 233 and 72 not out to lead India to a famous Test win over Australia.",
+    "answer": "Adelaide Oval, Adelaide, Australia",
+    "venue": "Adelaide Oval",
+    "city": "Adelaide",
+    "country": "Australia",
+    "lat": -34.9156,
+    "lon": 138.5961,
+    "year": 2003,
+    "fact": "It was India's first Test victory in Australia for 23 years; captain Sourav Ganguly said Dravid 'batted like God'.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+  },
+  {
+    "id": "a023",
+    "clue": "2001: Made to follow on against Australia, India fight back as VVS Laxman scores a stunning 281.",
+    "answer": "Eden Gardens, Kolkata, India",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "country": "India",
+    "lat": 22.5644,
+    "lon": 88.3433,
+    "year": 2001,
+    "fact": "Laxman and Rahul Dravid (180) added 376 runs, and the win ended Australia's run of 16 straight Test victories.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/V._V._S._Laxman"
+  },
+  {
+    "id": "a024",
+    "clue": "1987: Australia edge England by just seven runs in the World Cup final to win their first title.",
+    "answer": "Eden Gardens, Kolkata, India",
+    "venue": "Eden Gardens",
+    "city": "Kolkata",
+    "country": "India",
+    "lat": 22.5644,
+    "lon": 88.3433,
+    "year": 1987,
+    "fact": "It was the first World Cup final ever played outside England, and the first of Australia's many World Cup wins.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "world-cup"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Eden_Gardens"
+  },
+  {
+    "id": "a025",
+    "clue": "February 1999: Leg-spinner Anil Kumble takes all ten Pakistan wickets in an innings, finishing with 10/74.",
+    "answer": "Feroz Shah Kotla (now Arun Jaitley Stadium), Delhi, India",
+    "venue": "Feroz Shah Kotla (now Arun Jaitley Stadium)",
+    "city": "Delhi",
+    "country": "India",
+    "lat": 28.6378,
+    "lon": 77.2431,
+    "year": 1999,
+    "fact": "Kumble joined Jim Laker as only the second man to take all ten in a Test innings; Bengaluru later named a traffic circle after him.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Anil_Kumble"
+  },
+  {
+    "id": "a026",
+    "clue": "1986: Dean Jones makes 210 and Australia and India finish level in only the second tied Test ever.",
+    "answer": "M. A. Chidambaram Stadium (Chepauk), Chennai, India",
+    "venue": "M. A. Chidambaram Stadium (Chepauk)",
+    "city": "Chennai",
+    "country": "India",
+    "lat": 13.0628,
+    "lon": 80.2794,
+    "year": 1986,
+    "fact": "The match ended when Greg Matthews trapped Maninder Singh lbw; the captains were Allan Border and Kapil Dev.",
+    "difficulty": 2,
+    "tags": [
+      "test"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tied_Test"
+  },
+  {
+    "id": "a027",
+    "clue": "2008: Virender Sehwag blasts 319 against South Africa, the fastest triple century in Test history.",
+    "answer": "M. A. Chidambaram Stadium (Chepauk), Chennai, India",
+    "venue": "M. A. Chidambaram Stadium (Chepauk)",
+    "city": "Chennai",
+    "country": "India",
+    "lat": 13.0628,
+    "lon": 80.2794,
+    "year": 2008,
+    "fact": "Sehwag reached 300 from just 278 balls; it was his second Test triple, after his 309 against Pakistan in 2004.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+  },
+  {
+    "id": "a028",
+    "clue": "1988: Debutant leg-spinner Narendra Hirwani takes 16 West Indies wickets in a single Test.",
+    "answer": "M. A. Chidambaram Stadium (Chepauk), Chennai, India",
+    "venue": "M. A. Chidambaram Stadium (Chepauk)",
+    "city": "Chennai",
+    "country": "India",
+    "lat": 13.0628,
+    "lon": 80.2794,
+    "year": 1988,
+    "fact": "Hirwani took 8/61 and 8/75 for 16/136, beating Bob Massie's debut record by one run, and five of his victims were stumped by Kiran More.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "bowling",
+      "record",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Narendra_Hirwani"
+  },
+  {
+    "id": "a029",
+    "clue": "May 1997: Saeed Anwar makes 194 against India, the highest score in men's ODIs at the time.",
+    "answer": "M. A. Chidambaram Stadium (Chepauk), Chennai, India",
+    "venue": "M. A. Chidambaram Stadium (Chepauk)",
+    "city": "Chennai",
+    "country": "India",
+    "lat": 13.0628,
+    "lon": 80.2794,
+    "year": 1997,
+    "fact": "The record lasted almost 13 years until Charles Coventry equalled it in 2009 and Sachin Tendulkar passed it with 200 in 2010.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Saeed_Anwar"
+  },
+  {
+    "id": "a030",
+    "clue": "April 2008: Brendon McCullum smashes 158 not out for Kolkata in the very first IPL match.",
+    "answer": "M. Chinnaswamy Stadium, Bengaluru, India",
+    "venue": "M. Chinnaswamy Stadium",
+    "city": "Bengaluru",
+    "country": "India",
+    "lat": 12.9788,
+    "lon": 77.5996,
+    "year": 2008,
+    "fact": "McCullum hit 13 sixes; Kolkata made 222/3, then bowled the home side Royal Challengers out for 82 to win by 140 runs.",
+    "difficulty": 1,
+    "tags": [
+      "t20",
+      "ipl",
+      "league",
+      "first",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+  },
+  {
+    "id": "a031",
+    "clue": "1985: Ravi Shastri, playing for Bombay against Baroda, hits six sixes in an over and a 200 in 113 minutes.",
+    "answer": "Wankhede Stadium, Mumbai, India",
+    "venue": "Wankhede Stadium",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 18.9389,
+    "lon": 72.8258,
+    "year": 1985,
+    "fact": "The over came from left-arm spinner Tilak Raj, and Shastri's 123-ball double hundred was the fastest in first-class cricket for decades.",
+    "difficulty": 2,
+    "tags": [
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wankhede_Stadium"
+  },
+  {
+    "id": "a032",
+    "clue": "1987: Sunil Gavaskar's 63 against Pakistan makes him the first batsman to reach 10,000 Test runs.",
+    "answer": "Motera Stadium (now Narendra Modi Stadium), Ahmedabad, India",
+    "venue": "Motera Stadium (now Narendra Modi Stadium)",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0914,
+    "lon": 72.5972,
+    "year": 1987,
+    "fact": "The old stadium on this site was later rebuilt as the world's largest cricket ground, holding about 132,000 people.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sunil_Gavaskar"
+  },
+  {
+    "id": "a033",
+    "clue": "1996 World Cup: Kenya bowl out West Indies and win by 73 runs in one of cricket's biggest upsets.",
+    "answer": "Nehru Stadium, Pune, India",
+    "venue": "Nehru Stadium",
+    "city": "Pune",
+    "country": "India",
+    "lat": 18.5022,
+    "lon": 73.8556,
+    "year": 1996,
+    "fact": "The match was played on 29 February 1996, a leap-day shock that made Kenya the talk of the tournament.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "world-cup",
+      "associate"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nehru_Stadium,_Pune"
+  },
+  {
+    "id": "a034",
+    "clue": "1987: India's Chetan Sharma bowls three New Zealanders in a row for the first World Cup hat-trick.",
+    "answer": "Vidarbha Cricket Association Ground, Nagpur, India",
+    "venue": "Vidarbha Cricket Association Ground",
+    "city": "Nagpur",
+    "country": "India",
+    "lat": 21.1573,
+    "lon": 79.0765,
+    "year": 1987,
+    "fact": "Sharma clean bowled Ken Rutherford, Ian Smith and Ewen Chatfield on consecutive balls.",
+    "difficulty": 3,
+    "tags": [
+      "odi",
+      "world-cup",
+      "bowling",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Chetan_Sharma"
+  },
+  {
+    "id": "a035",
+    "clue": "1997 Women's World Cup: Australia captain Belinda Clark makes 229 not out against Denmark.",
+    "answer": "Middle Income Group Ground, Mumbai, India",
+    "venue": "Middle Income Group Ground",
+    "city": "Mumbai",
+    "country": "India",
+    "lat": 19.0582,
+    "lon": 72.8483,
+    "year": 1997,
+    "fact": "It was the first double hundred in any ODI, men's or women's, and Australia won the game by 369 runs.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "women",
+      "world-cup",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Middle_Income_Group_Club_Ground"
+  },
+  {
+    "id": "a036",
+    "clue": "November 1989: A 16-year-old Sachin Tendulkar makes his Test debut against Pakistan.",
+    "answer": "National Stadium, Karachi, Pakistan",
+    "venue": "National Stadium",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "lat": 24.8961,
+    "lon": 67.0814,
+    "year": 1989,
+    "fact": "Tendulkar was 16 years and 205 days old and made 15, bowled by Waqar Younis, who was also making his debut.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "first",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+  },
+  {
+    "id": "a037",
+    "clue": "January 2006: Irfan Pathan takes a hat-trick in the very first over of a Test against Pakistan.",
+    "answer": "National Stadium, Karachi, Pakistan",
+    "venue": "National Stadium",
+    "city": "Karachi",
+    "country": "Pakistan",
+    "lat": 24.8961,
+    "lon": 67.0814,
+    "year": 2006,
+    "fact": "Pathan removed Salman Butt, Younis Khan and Mohammad Yousuf; he remains the only bowler with a first-over Test hat-trick.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Irfan_Pathan"
+  },
+  {
+    "id": "a038",
+    "clue": "1996: Aravinda de Silva scores 107 not out as Sri Lanka beat Australia to win the World Cup.",
+    "answer": "Gaddafi Stadium, Lahore, Pakistan",
+    "venue": "Gaddafi Stadium",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "lat": 31.5133,
+    "lon": 74.3333,
+    "year": 1996,
+    "fact": "De Silva also took 3/42 with the ball; it was the first World Cup final held in Pakistan.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1996_Cricket_World_Cup_final"
+  },
+  {
+    "id": "a039",
+    "clue": "2004: Virender Sehwag hits 309, the first Test triple century by an Indian, as India crush Pakistan.",
+    "answer": "Multan Cricket Stadium, Multan, Pakistan",
+    "venue": "Multan Cricket Stadium",
+    "city": "Multan",
+    "country": "Pakistan",
+    "lat": 30.1708,
+    "lon": 71.5247,
+    "year": 2004,
+    "fact": "India won the Test by an innings; Sehwag would later add a second Test triple with 319 against South Africa.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+  },
+  {
+    "id": "a040",
+    "clue": "1996: Batting at No. 8, Wasim Akram smashes 257 not out against Zimbabwe.",
+    "answer": "Sheikhupura Stadium, Sheikhupura, Pakistan",
+    "venue": "Sheikhupura Stadium",
+    "city": "Sheikhupura",
+    "country": "Pakistan",
+    "lat": 31.708,
+    "lon": 73.975,
+    "year": 1996,
+    "fact": "It is the highest Test score by a No. 8 batsman and included a record 12 sixes in a Test innings.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+  },
+  {
+    "id": "a041",
+    "clue": "1986 Austral-Asia Cup final: Javed Miandad hits the last ball for six to beat India.",
+    "answer": "Sharjah Cricket Stadium, Sharjah, United Arab Emirates",
+    "venue": "Sharjah Cricket Stadium",
+    "city": "Sharjah",
+    "country": "United Arab Emirates",
+    "lat": 25.3308,
+    "lon": 55.4208,
+    "year": 1986,
+    "fact": "Miandad finished on 116 not out, and the win was Pakistan's first title at a major tournament.",
+    "difficulty": 1,
+    "tags": [
+      "odi"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sharjah_Cricket_Stadium"
+  },
+  {
+    "id": "a042",
+    "clue": "April 1998: Sachin Tendulkar's 'Desert Storm' 143 against Australia, interrupted by a sandstorm.",
+    "answer": "Sharjah Cricket Stadium, Sharjah, United Arab Emirates",
+    "venue": "Sharjah Cricket Stadium",
+    "city": "Sharjah",
+    "country": "United Arab Emirates",
+    "lat": 25.3308,
+    "lon": 55.4208,
+    "year": 1998,
+    "fact": "Tendulkar then made another hundred against Australia in the final; in a 2020 ICC poll the 143 was voted his best ODI innings.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+  },
+  {
+    "id": "a043",
+    "clue": "1994: Brian Lara makes 375 against England to break Garry Sobers' long-standing Test record.",
+    "answer": "Antigua Recreation Ground, St John's, Antigua and Barbuda",
+    "venue": "Antigua Recreation Ground",
+    "city": "St John's",
+    "country": "Antigua and Barbuda",
+    "lat": 17.1223,
+    "lon": -61.839,
+    "year": 1994,
+    "fact": "Lara added 501 not out in county cricket a few weeks later, and in 2004 he made 400 not out on this same ground.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Antigua_Recreation_Ground"
+  },
+  {
+    "id": "a044",
+    "clue": "2004: Brian Lara reclaims the Test batting record with 400 not out against England.",
+    "answer": "Antigua Recreation Ground, St John's, Antigua and Barbuda",
+    "venue": "Antigua Recreation Ground",
+    "city": "St John's",
+    "country": "Antigua and Barbuda",
+    "lat": 17.1223,
+    "lon": -61.839,
+    "year": 2004,
+    "fact": "Lara's 400* is still the highest score in Test cricket; he scored it on the same ground as his 375 ten years earlier.",
+    "difficulty": 1,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+  },
+  {
+    "id": "a045",
+    "clue": "1986: Viv Richards blasts a 56-ball century against England, then the fastest in Test history.",
+    "answer": "Antigua Recreation Ground, St John's, Antigua and Barbuda",
+    "venue": "Antigua Recreation Ground",
+    "city": "St John's",
+    "country": "Antigua and Barbuda",
+    "lat": 17.1223,
+    "lon": -61.839,
+    "year": 1986,
+    "fact": "Richards was born in this city, so the record came in front of a home crowd; Misbah-ul-Haq later equalled the 56-ball mark.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Viv_Richards"
+  },
+  {
+    "id": "a046",
+    "clue": "1958: Aged just 21, Garry Sobers turns his first Test century into a record 365 not out against Pakistan.",
+    "answer": "Sabina Park, Kingston, Jamaica",
+    "venue": "Sabina Park",
+    "city": "Kingston",
+    "country": "Jamaica",
+    "lat": 17.9778,
+    "lon": -76.7825,
+    "year": 1958,
+    "fact": "Sobers is the youngest player to break the Test scoring record, and his 365* stood until Brian Lara's 375 in 1994.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Garfield_Sobers"
+  },
+  {
+    "id": "a047",
+    "clue": "St Patrick's Day 2007: World Cup debutants Ireland beat Pakistan by three wickets.",
+    "answer": "Sabina Park, Kingston, Jamaica",
+    "venue": "Sabina Park",
+    "city": "Kingston",
+    "country": "Jamaica",
+    "lat": 17.9778,
+    "lon": -76.7825,
+    "year": 2007,
+    "fact": "Niall O'Brien top-scored with 72 for Ireland, who were playing in their first World Cup and beat the world's fourth-ranked side.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "world-cup",
+      "associate"
+    ],
+    "source": "https://www.espncricinfo.com/wc2007/content/story/285833.html"
+  },
+  {
+    "id": "a048",
+    "clue": "2007: Adam Gilchrist hits 149 as Australia beat Sri Lanka for a third straight World Cup title.",
+    "answer": "Kensington Oval, Bridgetown, Barbados",
+    "venue": "Kensington Oval",
+    "city": "Bridgetown",
+    "country": "Barbados",
+    "lat": 13.1051,
+    "lon": -59.6226,
+    "year": 2007,
+    "fact": "Gilchrist's 149 is the highest score by any batsman in a World Cup final; it was Australia's fourth title overall.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2007_Cricket_World_Cup"
+  },
+  {
+    "id": "a049",
+    "clue": "1999: Brian Lara's unbeaten 153 against Australia, rated by Wisden among the greatest Test innings.",
+    "answer": "Kensington Oval, Bridgetown, Barbados",
+    "venue": "Kensington Oval",
+    "city": "Bridgetown",
+    "country": "Barbados",
+    "lat": 13.1051,
+    "lon": -59.6226,
+    "year": 1999,
+    "fact": "Wisden placed Lara's 153 not out second only to Don Bradman's 270 in its ranking of the best Test innings.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+  },
+  {
+    "id": "a050",
+    "clue": "1958: Following on 473 behind, Hanif Mohammad bats over 16 hours for 337 against West Indies.",
+    "answer": "Kensington Oval, Bridgetown, Barbados",
+    "venue": "Kensington Oval",
+    "city": "Bridgetown",
+    "country": "Barbados",
+    "lat": 13.1051,
+    "lon": -59.6226,
+    "year": 1958,
+    "fact": "Hanif's innings lasted more than 970 minutes, the longest in Test history, and it saved the match for Pakistan.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Hanif_Mohammad"
+  },
+  {
+    "id": "a051",
+    "clue": "1976: India chase down 406 in the fourth innings to beat Clive Lloyd's West Indies.",
+    "answer": "Queen's Park Oval, Port of Spain, Trinidad and Tobago",
+    "venue": "Queen's Park Oval",
+    "city": "Port of Spain",
+    "country": "Trinidad and Tobago",
+    "lat": 10.6674,
+    "lon": -61.5237,
+    "year": 1976,
+    "fact": "India passed the West Indies' total in a record 406-run fourth-innings chase to win the second Test of their 1976 tour.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Queen%27s_Park_Oval"
+  },
+  {
+    "id": "a052",
+    "clue": "2007 World Cup: Lasith Malinga takes four wickets in four balls against South Africa.",
+    "answer": "Providence Stadium, Providence (near Georgetown), Guyana",
+    "venue": "Providence Stadium",
+    "city": "Providence (near Georgetown)",
+    "country": "Guyana",
+    "lat": 6.7578,
+    "lon": -58.178,
+    "year": 2007,
+    "fact": "Malinga became the first bowler in international cricket to take four wickets in four consecutive deliveries.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "world-cup",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Providence_Stadium"
+  },
+  {
+    "id": "a053",
+    "clue": "2007 World Cup: Herschelle Gibbs hits Dutch spinner Daan van Bunge for six sixes in one over.",
+    "answer": "Warner Park, Basseterre, Saint Kitts and Nevis",
+    "venue": "Warner Park",
+    "city": "Basseterre",
+    "country": "Saint Kitts and Nevis",
+    "lat": 17.2986,
+    "lon": -62.7219,
+    "year": 2007,
+    "fact": "Gibbs became the first man to hit six sixes in an over in international cricket, and South Africa won by 221 runs.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "batting",
+      "associate",
+      "record"
+    ],
+    "source": "https://ssl.espncricinfo.com/series/icc-world-cup-2006-07-125929/netherlands-vs-south-africa-7th-match-group-a-247462/match-report"
+  },
+  {
+    "id": "a054",
+    "clue": "March 2006: Australia make 434/4, then South Africa chase it down in the famous '438 game'.",
+    "answer": "Wanderers Stadium, Johannesburg, South Africa",
+    "venue": "Wanderers Stadium",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "lat": -26.1311,
+    "lon": 28.0575,
+    "year": 2006,
+    "fact": "Ricky Ponting hit 164 and Herschelle Gibbs 175; Mark Boucher hit the winning boundary with one ball left and one wicket in hand.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "record",
+      "batting"
+    ],
+    "source": "https://www.espncricinfo.com/print/story/240507"
+  },
+  {
+    "id": "a055",
+    "clue": "2003 World Cup final: Ricky Ponting hits 140 not out with eight sixes as Australia thrash India.",
+    "answer": "Wanderers Stadium, Johannesburg, South Africa",
+    "venue": "Wanderers Stadium",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "lat": -26.1311,
+    "lon": 28.0575,
+    "year": 2003,
+    "fact": "Australia piled up 359/2 and won by 125 runs to claim their second World Cup in a row.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "captaincy",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2003_Cricket_World_Cup_final"
+  },
+  {
+    "id": "a056",
+    "clue": "2007: MS Dhoni's India beat Pakistan by five runs to win the first World Twenty20.",
+    "answer": "Wanderers Stadium, Johannesburg, South Africa",
+    "venue": "Wanderers Stadium",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "lat": -26.1311,
+    "lon": 28.0575,
+    "year": 2007,
+    "fact": "Joginder Sharma bowled the last over and Sreesanth caught Misbah-ul-Haq's scoop; Gautam Gambhir top-scored with 75.",
+    "difficulty": 1,
+    "tags": [
+      "t20",
+      "world-cup",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final"
+  },
+  {
+    "id": "a057",
+    "clue": "September 2007: Yuvraj Singh hits Stuart Broad for six sixes in an over at the first World Twenty20.",
+    "answer": "Kingsmead, Durban, South Africa",
+    "venue": "Kingsmead",
+    "city": "Durban",
+    "country": "South Africa",
+    "lat": -29.85,
+    "lon": 31.0278,
+    "year": 2007,
+    "fact": "Yuvraj was the first to hit six sixes in an over in Twenty20 cricket, and his fifty in that game was the fastest in any format.",
+    "difficulty": 1,
+    "tags": [
+      "t20",
+      "world-cup",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kingsmead_Cricket_Ground"
+  },
+  {
+    "id": "a058",
+    "clue": "1939: The 'Timeless Test' between South Africa and England is finally abandoned as a draw.",
+    "answer": "Kingsmead, Durban, South Africa",
+    "venue": "Kingsmead",
+    "city": "Durban",
+    "country": "South Africa",
+    "lat": -29.85,
+    "lon": 31.0278,
+    "year": 1939,
+    "fact": "Play lasted nine days spread over twelve, and England, on 654/5 chasing 696, had to stop so they would not miss their boat home.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Timeless_Test"
+  },
+  {
+    "id": "a059",
+    "clue": "2007 World Twenty20: India and Pakistan tie, and India win the bowl-out 3-0.",
+    "answer": "Kingsmead, Durban, South Africa",
+    "venue": "Kingsmead",
+    "city": "Durban",
+    "country": "South Africa",
+    "lat": -29.85,
+    "lon": 31.0278,
+    "year": 2007,
+    "fact": "Virender Sehwag, Harbhajan Singh and Robin Uthappa all hit the stumps, while Pakistan's bowlers missed every time.",
+    "difficulty": 2,
+    "tags": [
+      "t20",
+      "world-cup"
+    ],
+    "source": "https://www.espncricinfo.com/series/8604/game/287862"
+  },
+  {
+    "id": "a060",
+    "clue": "March 1889: South Africa play their very first Test match, against England.",
+    "answer": "St George's Park, Gqeberha (Port Elizabeth), South Africa",
+    "venue": "St George's Park",
+    "city": "Gqeberha (Port Elizabeth)",
+    "country": "South Africa",
+    "lat": -33.9664,
+    "lon": 25.6103,
+    "year": 1889,
+    "fact": "England won by eight wickets in the match now counted as the start of South Africa's long Test history.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/St_George%27s_Park_Cricket_Ground"
+  },
+  {
+    "id": "a061",
+    "clue": "2003 World Cup: Sachin Tendulkar hits 98 off 75 balls as India chase 274 to beat Pakistan.",
+    "answer": "SuperSport Park, Centurion, South Africa",
+    "venue": "SuperSport Park",
+    "city": "Centurion",
+    "country": "South Africa",
+    "lat": -25.8597,
+    "lon": 28.1953,
+    "year": 2003,
+    "fact": "India won by six wickets with 26 balls to spare, and Tendulkar was player of the match.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "world-cup",
+      "batting"
+    ],
+    "source": "https://www.espncricinfo.com/series/icc-world-cup-2002-03-61124/india-vs-pakistan-36th-match-65268/live-cricket-score"
+  },
+  {
+    "id": "a062",
+    "clue": "2003 World Cup: Shoaib Akhtar bowls the first delivery officially timed at over 100 mph, to England.",
+    "answer": "Newlands, Cape Town, South Africa",
+    "venue": "Newlands",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "lat": -33.9736,
+    "lon": 18.4689,
+    "year": 2003,
+    "fact": "The ball was clocked at 161.3 km/h (100.2 mph) to Nick Knight; Shoaib said he had told his coach he would do it in his second over.",
+    "difficulty": 1,
+    "tags": [
+      "odi",
+      "world-cup",
+      "bowling",
+      "record"
+    ],
+    "source": "https://www.espncricinfo.com/print/story/126897"
+  },
+  {
+    "id": "a063",
+    "clue": "March 1956: New Zealand beat West Indies to record their first-ever Test victory.",
+    "answer": "Eden Park, Auckland, New Zealand",
+    "venue": "Eden Park",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "lat": -36.875,
+    "lon": 174.7447,
+    "year": 1956,
+    "fact": "It had taken New Zealand 26 years and 45 Tests to win one; the match was played from 9 to 13 March 1956.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team"
+  },
+  {
+    "id": "a064",
+    "clue": "February 2005: New Zealand and Australia play the first men's Twenty20 International.",
+    "answer": "Eden Park, Auckland, New Zealand",
+    "venue": "Eden Park",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "lat": -36.875,
+    "lon": 174.7447,
+    "year": 2005,
+    "fact": "Wisden noted that neither side took the game very seriously, but the format soon spread around the world.",
+    "difficulty": 2,
+    "tags": [
+      "t20",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Eden_Park"
+  },
+  {
+    "id": "a065",
+    "clue": "1991: Martin Crowe scores 299 and shares a record 467-run stand with Andrew Jones against Sri Lanka.",
+    "answer": "Basin Reserve, Wellington, New Zealand",
+    "venue": "Basin Reserve",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "lat": -41.3003,
+    "lon": 174.7803,
+    "year": 1991,
+    "fact": "Crowe's 299 stood as the highest Test score by a New Zealander until Brendon McCullum made 302 on the same ground.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Martin_Crowe"
+  },
+  {
+    "id": "a066",
+    "clue": "2002: Nathan Astle hits the fastest Test double century, 222 off 168 balls, against England.",
+    "answer": "Lancaster Park, Christchurch, New Zealand",
+    "venue": "Lancaster Park",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "lat": -43.5419,
+    "lon": 172.6542,
+    "year": 2002,
+    "fact": "Astle reached 200 in just 153 balls, hitting 28 fours and 11 sixes, though New Zealand still lost the Test.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nathan_Astle"
+  },
+  {
+    "id": "a067",
+    "clue": "1997: Sri Lanka pile up 952/6 against India, still the highest total in Test history.",
+    "answer": "R. Premadasa Stadium, Colombo, Sri Lanka",
+    "venue": "R. Premadasa Stadium",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "lat": 6.9397,
+    "lon": 79.8719,
+    "year": 1997,
+    "fact": "Sanath Jayasuriya made 340 in the innings, still the highest individual score at the ground.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/R._Premadasa_Stadium"
+  },
+  {
+    "id": "a068",
+    "clue": "February 1982: Bandula Warnapura leads Sri Lanka out for their first-ever Test, against England.",
+    "answer": "P. Saravanamuttu Stadium (P. Sara Oval), Colombo, Sri Lanka",
+    "venue": "P. Saravanamuttu Stadium (P. Sara Oval)",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "lat": 6.9189,
+    "lon": 79.8839,
+    "year": 1982,
+    "fact": "England won by seven wickets, but Sri Lanka returned to the same ground in 1985 to record their first Test win.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team"
+  },
+  {
+    "id": "a069",
+    "clue": "1985: Duleep Mendis captains Sri Lanka to their first Test win, beating India by 149 runs.",
+    "answer": "P. Saravanamuttu Stadium (P. Sara Oval), Colombo, Sri Lanka",
+    "venue": "P. Saravanamuttu Stadium (P. Sara Oval)",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "lat": 6.9189,
+    "lon": 79.8839,
+    "year": 1985,
+    "fact": "The win came at the same Colombo ground where Sri Lanka had played their first Test against England in 1982.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first",
+      "captaincy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sri_Lanka_national_cricket_team"
+  },
+  {
+    "id": "a070",
+    "clue": "March 2004: Shane Warne becomes only the second bowler, after Courtney Walsh, to take 500 Test wickets.",
+    "answer": "Galle International Stadium, Galle, Sri Lanka",
+    "venue": "Galle International Stadium",
+    "city": "Galle",
+    "country": "Sri Lanka",
+    "lat": 6.0316,
+    "lon": 80.216,
+    "year": 2004,
+    "fact": "Warne later joined Ian Botham in giving money to help rebuild this ground, which he had made famous with his 500th wicket.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shane_Warne"
+  },
+  {
+    "id": "a071",
+    "clue": "December 2007: Muttiah Muralitharan passes Shane Warne to become Test cricket's leading wicket-taker.",
+    "answer": "Asgiriya Stadium, Kandy, Sri Lanka",
+    "venue": "Asgiriya Stadium",
+    "city": "Kandy",
+    "country": "Sri Lanka",
+    "lat": 7.3,
+    "lon": 80.6341,
+    "year": 2007,
+    "fact": "The record fell during the first Test against England, played from 1 to 5 December 2007.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "bowling",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Asgiriya_Stadium"
+  },
+  {
+    "id": "a072",
+    "clue": "2006: Mahela Jayawardene and Kumar Sangakkara put on 624 against South Africa.",
+    "answer": "Sinhalese Sports Club Ground, Colombo, Sri Lanka",
+    "venue": "Sinhalese Sports Club Ground",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "lat": 6.9058,
+    "lon": 79.8694,
+    "year": 2006,
+    "fact": "Their 624-run stand is the highest partnership for any wicket in both Test and first-class cricket.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sinhalese_Sports_Club_Ground"
+  },
+  {
+    "id": "a073",
+    "clue": "November 2000: Bangladesh play their first Test, and Aminul Islam scores 145 against India.",
+    "answer": "Bangabandhu National Stadium, Dhaka, Bangladesh",
+    "venue": "Bangabandhu National Stadium",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "lat": 23.7278,
+    "lon": 90.4134,
+    "year": 2000,
+    "fact": "Aminul became only the third player to score a century in his country's first Test, though India won by nine wickets.",
+    "difficulty": 2,
+    "tags": [
+      "test",
+      "first",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team"
+  },
+  {
+    "id": "a074",
+    "clue": "1998: Jacques Kallis takes 5/30 as South Africa win the first ICC KnockOut, now the Champions Trophy.",
+    "answer": "Bangabandhu National Stadium, Dhaka, Bangladesh",
+    "venue": "Bangabandhu National Stadium",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "lat": 23.7278,
+    "lon": 90.4134,
+    "year": 1998,
+    "fact": "South Africa chased West Indies' 245 to win by four wickets, and Kallis was player of the final and of the tournament.",
+    "difficulty": 3,
+    "tags": [
+      "odi",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1998_ICC_KnockOut_Trophy"
+  },
+  {
+    "id": "a075",
+    "clue": "January 2005: Bangladesh beat Zimbabwe by 226 runs for their first-ever Test win.",
+    "answer": "M. A. Aziz Stadium, Chittagong, Bangladesh",
+    "venue": "M. A. Aziz Stadium",
+    "city": "Chittagong",
+    "country": "Bangladesh",
+    "lat": 22.3558,
+    "lon": 91.7678,
+    "year": 2005,
+    "fact": "Spinner Enamul Haque Jr took 12 wickets in the match, and captain Habibul Bashar made fifties in both innings.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first",
+      "bowling"
+    ],
+    "source": "https://en.wikipedia.org/wiki/M._A._Aziz_Stadium"
+  },
+  {
+    "id": "a076",
+    "clue": "October 1992: Zimbabwe play their first Test match, against India.",
+    "answer": "Harare Sports Club, Harare, Zimbabwe",
+    "venue": "Harare Sports Club",
+    "city": "Harare",
+    "country": "Zimbabwe",
+    "lat": -17.8142,
+    "lon": 31.0506,
+    "year": 1992,
+    "fact": "The Test ran from 18 to 22 October 1992, and this ground went on to host Zimbabwe's first Test win, over Pakistan, in 1995.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Harare_Sports_Club"
+  },
+  {
+    "id": "a077",
+    "clue": "1995: Grant Flower makes 201 not out as Zimbabwe beat Pakistan for their first Test win.",
+    "answer": "Harare Sports Club, Harare, Zimbabwe",
+    "venue": "Harare Sports Club",
+    "city": "Harare",
+    "country": "Zimbabwe",
+    "lat": -17.8142,
+    "lon": 31.0506,
+    "year": 1995,
+    "fact": "Zimbabwe declared on 544/4 and won by an innings and 64 runs; Flower faced 523 balls and hit only 12 boundaries.",
+    "difficulty": 3,
+    "tags": [
+      "test",
+      "first",
+      "batting"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Grant_Flower"
+  },
+  {
+    "id": "a078",
+    "clue": "2003 World Cup: Collins Obuya takes five wickets as Kenya beat Sri Lanka.",
+    "answer": "Gymkhana Club Ground, Nairobi, Kenya",
+    "venue": "Gymkhana Club Ground",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "lat": -1.27,
+    "lon": 36.8274,
+    "year": 2003,
+    "fact": "This ground staged two matches at the 2003 World Cup, and Kenya's win over Sri Lanka came on 24 February.",
+    "difficulty": 3,
+    "tags": [
+      "odi",
+      "world-cup",
+      "associate",
+      "bowling"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Gymkhana_Club_Ground"
+  },
+  {
+    "id": "a079",
+    "clue": "October 1996: In his first international innings, Shahid Afridi hits a 37-ball century against Sri Lanka.",
+    "answer": "Gymkhana Club Ground, Nairobi, Kenya",
+    "venue": "Gymkhana Club Ground",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "lat": -1.27,
+    "lon": 36.8274,
+    "year": 1996,
+    "fact": "It was the fastest ODI hundred at the time; Afridi hit 11 sixes and was batting at No. 3 as a pinch-hitter.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+  },
+  {
+    "id": "a080",
+    "clue": "April 1996: Sanath Jayasuriya reaches a 48-ball hundred against Pakistan, then the fastest in ODIs.",
+    "answer": "The Padang, Singapore, Singapore",
+    "venue": "The Padang",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lat": 1.2906,
+    "lon": 103.8531,
+    "year": 1996,
+    "fact": "Jayasuriya made 134 off 65 balls on a ground that is now a national monument, though Pakistan went on to win the tournament.",
+    "difficulty": 2,
+    "tags": [
+      "odi",
+      "batting",
+      "record"
+    ],
+    "source": "https://en.wikipedia.org/wiki/1995%E2%80%9396_Singer_Cup"
+  }
+]
