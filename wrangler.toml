@@ -1,0 +1,27 @@
+# Cloudflare Pages project for Silly Point. Free plan allows commercial use.
+name = "sillypoint"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[vars]
+LAUNCH_DATE = "2027-01-01"           # day No. 1; set to your real launch day
+SITE_URL = "https://sillypoint.example"
+PRICE_LABEL_MONTHLY = "$2.99"         # must match the Stripe prices
+PRICE_LABEL_YEARLY = "$19.99"
+TRIAL_DAYS = "7"                      # 0 turns the free trial off
+
+# Score comparison ("you beat 64% of players"). Create with:
+#   npx wrangler d1 create sillypoint && npx wrangler d1 execute sillypoint --remote --file=schema.sql
+# then paste the database_id below and uncomment.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "sillypoint"
+# database_id = "PASTE-ID-HERE"
+
+# Secrets (set in the Cloudflare dashboard or with `npx wrangler pages secret put NAME`):
+#   TOKEN_SECRET          long random string; signs Pro passes
+#   STRIPE_SECRET_KEY     sk_live_... (or rk_live_ restricted key)
+#   STRIPE_PRICE_MONTHLY  price_... for the monthly plan
+#   STRIPE_PRICE_YEARLY   price_... for the yearly plan
+#   RESEND_API_KEY        optional: lets Pro players restore on a new device by email
+#   MAIL_FROM             optional: "Silly Point <hello@yourdomain>"

@@ -1,7 +1,8 @@
 // The globe. MapLibre GL JS with Natural Earth country shapes (public domain), no tile server.
 import maplibregl, { type Map as MLMap, type StyleSpecification, Marker } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { greatCircle } from '../../shared/score';
+import type * as GeoJSON from 'geojson';
+import { greatCircle, distanceKm } from '../../shared/score';
 import { ballSvg } from './icons';
 
 const C = { sea: '#dfe5e1', land: '#f6f1e6', border: '#cdc3ae', coast: '#bfb49c', grid: 'rgba(26,30,25,0.06)', line: '#1a1e19' };
@@ -38,12 +39,12 @@ export interface GameMap {
   spin(on: boolean): void;
   overview(): void;
   layout(home: boolean): void;
-  reveal(guess: { lat: number; lon: number }, answer: { lat: number; lon: number }, padding: { top: number; bottom: number }): void;
+  reveal(guess: { lat: number; lon: number }, answer: { lat: number; lon: number }, padding: { top: number; bottom: number; right?: number }): void;
   clear(): void;
   zoomBy(d: number): void;
 }
 
-const overviewZoom = () => Math.log2(Math.min(innerWidth * (innerWidth >= 900 ? 0.55 : 1), innerHeight * 0.9) / 260) + 0.75;
+const overviewZoom = () => Math.log2(Math.min(innerWidth * (innerWidth >= 900 || innerHeight < 520 ? 0.5 : 0.92), innerHeight * 0.85) / 260) + 0.6;
 
 export function createMap(el: HTMLElement): GameMap {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -61,12 +62,11 @@ export function createMap(el: HTMLElement): GameMap {
     touchPitch: false,
     renderWorldCopies: false,
     fadeDuration: 0,
-    preserveDrawingBuffer: false,
   });
   map.touchZoomRotate.disableRotation();
   // On wide screens the home card sits on the left, so centre the globe in the space that's left.
   let homeLayout = true;
-  const fitPadding = () => map.setPadding(!homeLayout ? { left: 0, right: 0, top: 0, bottom: 0 } : { left: innerWidth >= 900 ? Math.min(620, innerWidth * 0.42) : 0, right: 0, top: 0, bottom: innerWidth < 900 ? Math.min(260, innerHeight * 0.3) : 0 });
+  const fitPadding = () => map.setPadding(!homeLayout ? { left: 0, right: 0, top: 0, bottom: 0 } : innerHeight < 520 && innerWidth > innerHeight ? { left: innerWidth * 0.5, right: 0, top: 40, bottom: 0 } : { left: innerWidth >= 900 ? Math.min(620, innerWidth * 0.42) : 0, right: 0, top: 0, bottom: innerWidth < 900 ? Math.min(260, innerHeight * 0.3) : 0 });
   fitPadding();
   addEventListener('resize', fitPadding);
   map.keyboard.disableRotation();
@@ -118,12 +118,19 @@ export function createMap(el: HTMLElement): GameMap {
       markers.push(g, a);
       const line = greatCircle([guess.lon, guess.lat], [answer.lon, answer.lat]);
       (map.getSource('miss') as maplibregl.GeoJSONSource).setData({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: line } });
-      const lons = line.map((p) => p[0]);
-      const lats = line.map((p) => p[1]);
-      const pad = { top: padding.top, bottom: padding.bottom, left: 40, right: 40 };
-      const bounds: [[number, number], [number, number]] = [[Math.min(...lons), Math.min(...lats)], [Math.max(...lons), Math.max(...lats)]];
-      const cam = map.cameraForBounds(bounds, { padding: pad, maxZoom: 6 });
-      if (cam) map.flyTo({ ...cam, zoom: Math.max(0.8, Math.min(6, cam.zoom ?? 2)), duration: reduce ? 0 : 1300, essential: true });
+      const wrap = (lon: number) => ((lon + 540) % 360) - 180;
+      const mid = line[Math.floor(line.length / 2)];
+      const km = distanceKm(guess.lat, guess.lon, answer.lat, answer.lon);
+      // Zoom so the whole miss fits; on a globe this is close enough without bounds maths,
+      // which breaks for lines that cross the date line.
+      const usable = Math.max(200, Math.min(innerWidth - 80 - (padding.right ?? 0), innerHeight - padding.top - padding.bottom));
+      const zoom = Math.max(0.6, Math.min(6, Math.log2((usable / 512) * (40075 / Math.max(km * 1.35, 60)))));
+      const offset: [number, number] = [-(padding.right ?? 0) / 2, (padding.top - padding.bottom) / 2];
+      try {
+        map.flyTo({ center: [wrap(mid[0]), mid[1]], zoom, offset, duration: reduce ? 0 : 1300, essential: true });
+      } catch {
+        map.jumpTo({ center: [wrap(answer.lon), answer.lat] });
+      }
     },
     clear() {
       markers.splice(0).forEach((m) => m.remove());

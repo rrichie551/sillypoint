@@ -1,10 +1,16 @@
 {
   "name": "sillypoint",
   "version": "1.0.0",
-  "description": "",
+  "description": "Silly Point: the daily cricket map game",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "node scripts/build-rounds.mjs && vite",
+    "build": "node scripts/build-rounds.mjs && vite build && node scripts/build-pages.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node tests/e2e/run.mjs",
+    "deploy": "npm run build && wrangler pages deploy dist"
   },
   "keywords": [],
   "author": "",
@@ -16,9 +22,13 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/geojson": "^7946.0.16",
+    "playwright-core": "^1.66.1",
     "typescript": "^7.1.2",
     "vite": "^6.4.6",
     "vitest": "^5.1.2",
     "wrangler": "^4.176.0"
-  }
+  },
+  "type": "module",
+  "private": true
 }

@@ -1,0 +1,27 @@
+@font-face { font-family: 'Instrument Serif'; src: url(/fonts/instrument-serif-latin-400-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Instrument Serif'; font-style: italic; src: url(/fonts/instrument-serif-latin-400-italic.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Inter Variable'; src: url(/fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { --paper:#f4efe4; --raised:#fbf8f1; --sunk:#ebe4d5; --ink:#1a1e19; --ink-2:#565c52; --ink-3:#8a8d82; --line:rgba(26,30,25,.1); --pitch:#234c39; --cherry:#b0342b; }
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; color: var(--ink); font: 17px/1.65 'Inter Variable', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--pitch); }
+header, main, footer { width: min(720px, calc(100% - 40px)); margin: 0 auto; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+.wordmark { font-family: 'Instrument Serif', Georgia, serif; font-size: 26px; color: var(--ink); text-decoration: none; }
+.wordmark::after { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--cherry); margin-left: 3px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: var(--pitch); color: #f7f3ea; text-decoration: none; font-weight: 560; font-size: 15px; }
+h1, h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; letter-spacing: -.015em; line-height: 1.05; }
+h1 { font-size: clamp(44px, 9vw, 68px); margin: 36px 0 16px; }
+h1 em { color: var(--pitch); }
+h2 { font-size: 32px; margin: 48px 0 10px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+p, li { color: var(--ink-2); }
+.lead { font-size: 19px; max-width: 36em; }
+.card { background: var(--raised); border: 1px solid var(--line); border-radius: 22px; padding: 22px 24px; margin: 18px 0; }
+.card p:last-child { margin-bottom: 0; }
+details summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+code { background: var(--sunk); padding: 2px 6px; border-radius: 6px; font-size: .9em; }
+footer { padding: 56px 0 40px; font-size: 14px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 8px 18px; border-top: 1px solid var(--line); margin-top: 64px; }
+footer a { color: var(--ink-3); text-decoration: none; }
+footer a:hover { color: var(--ink); }

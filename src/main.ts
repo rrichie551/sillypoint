@@ -150,7 +150,7 @@ function openPro(reason: ProReason) {
     </div>
     <button class="btn btn-primary btn-block" data-go>${trial ? `Start ${config.trialDays}-day free trial` : 'Continue'}</button>
     <p class="fine">${trial ? `You won't be charged until day ${config.trialDays + 1}. ` : ''}Cancel any time in two taps. Payments are handled by Stripe.</p>
-    <div class="links"><button class="btn-text" data-restore style="font-size:13px;min-height:36px">Already Pro? Restore</button><button class="btn-text" data-close style="font-size:13px;min-height:36px">Not now</button></div>`, { label: 'Silly Point Pro' });
+    <div class="links"><button class="btn-text" data-restore style="font-size:13px;min-height:44px">Already Pro? Restore</button><button class="btn-text" data-close style="font-size:13px;min-height:44px">Not now</button></div>`, { label: 'Silly Point Pro' });
   const opts = s.querySelectorAll<HTMLButtonElement>('[data-plan]');
   opts.forEach((o) => o.addEventListener('click', () => { plan = o.dataset.plan as typeof plan; opts.forEach((x) => x.setAttribute('aria-checked', String(x === o))); }));
   const go = s.querySelector<HTMLButtonElement>('[data-go]')!;
@@ -266,10 +266,12 @@ function play(round: Round, key: string) {
       <p class="fact">${esc(q.fact)}</p>
       <button class="btn btn-primary btn-block" data-next>${last ? 'See your score' : 'Next moment'} ${icons.arrow}</button>`;
     app.appendChild(sheetEl);
-    gm.reveal(g, q, { top: clueH + 30, bottom: sheetEl.getBoundingClientRect().height + 40 });
     const next = sheetEl.querySelector<HTMLButtonElement>('[data-next]')!;
-    next.focus({ preventScroll: true });
     next.addEventListener('click', () => (last ? finish() : ask()));
+    const land = innerHeight < 520 && innerWidth > innerHeight;
+    const gmReveal = () => gm.reveal(g, q, land ? { top: 60, bottom: 20, right: sheetEl.getBoundingClientRect().width + 30 } : { top: clueH + 30, bottom: sheetEl.getBoundingClientRect().height + 40 });
+    try { gmReveal(); } catch (e) { console.warn(e); }
+    next.focus({ preventScroll: true });
   };
   const finish = () => {
     if (round.number > 0) api.score(round.date, state.total).then((r) => { if (r.stats) { lastStats.set(state.key, r.stats); paintStats(state); } }).catch(() => {});
@@ -298,7 +300,7 @@ function showResults(p: Play, round?: Round) {
       <ul class="picks">${p.picks.map((x, i) => `<li><span class="d ${tierFor(x.points)}"></span><span class="v">${esc(names[i] || `Moment ${i + 1}`)}<span class="muted"> · ${esc(fmtKm(x.km).replace(' away', ''))}</span></span><span class="p">${x.points}</span></li>`).join('')}</ul>
       <div class="facts-row">
         <div><b class="num" data-beat>–</b><span>Beat today</span></div>
-        <div><b class="num" data-avg>–</b><span>Average score</span></div>
+        <div><b class="num" data-avg>–</b><span>Average</span></div>
         <div><b class="num">${s.streak}</b><span>Day streak</span></div>
       </div>
       <div class="share-row">

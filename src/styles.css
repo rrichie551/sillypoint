@@ -80,7 +80,7 @@ a { color: inherit; }
 .icon-btn:hover { background: rgba(255, 255, 255, 0.55); color: var(--ink); }
 .icon-btn svg { width: 20px; height: 20px; }
 .pro-pill {
-  height: 32px; padding: 0 12px; margin: 5px 4px 0 0; border-radius: 999px; border: 1px solid var(--line-strong);
+  height: 40px; padding: 0 14px; margin: 1px 4px 0 0; border-radius: 999px; border: 1px solid var(--line-strong);
   background: rgba(251, 248, 241, 0.7); font-size: 13px; font-weight: 550; letter-spacing: 0.01em; color: var(--ink);
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }
@@ -156,7 +156,7 @@ a { color: inherit; }
   animation: fade 0.6s 0.4s var(--ease) both;
 }
 .hint .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--pitch); animation: pulse 1.8s infinite; }
-.zoom { position: absolute; right: clamp(12px, 3vw, 28px); bottom: calc(28px + var(--safe-bottom)); display: grid; gap: 6px; }
+.zoom { position: absolute; right: clamp(12px, 3vw, 28px); top: 50%; transform: translateY(-20%); display: grid; gap: 6px; }
 .zoom button { width: 44px; height: 44px; border-radius: 14px; border: 1px solid rgba(255,255,255,.6); display: grid; place-items: center; color: var(--ink-2); }
 .zoom svg { width: 18px; height: 18px; }
 
@@ -287,4 +287,17 @@ a { color: inherit; }
   .clue p { font-size: 20px; }
   .reveal .pts { font-size: 42px; }
   .reveal .fact { margin-bottom: 12px; font-size: 14px; }
+}
+
+/* short landscape phones: clue on the left, result on the right */
+@media (max-height: 520px) and (orientation: landscape) {
+  .topbar { padding-top: calc(6px + var(--safe-top)); padding-bottom: 6px; }
+  .clue { left: 12px; transform: none; top: calc(54px + var(--safe-top)); width: min(46%, 520px); animation-name: fade; }
+  .reveal { left: auto; right: 12px; transform: none; bottom: 10px; width: min(48%, 520px); max-height: calc(100% - 64px); overflow-y: auto; animation-name: rise-in; padding: 14px 18px; }
+  .reveal .pts { font-size: 38px; }
+  .reveal .fact { margin-bottom: 10px; }
+  .hint { left: 12px; transform: none; bottom: 12px; animation-name: fade; }
+  .home { left: 12px; right: auto; transform: none; top: calc(54px + var(--safe-top)); bottom: 10px; width: min(52%, 520px); overflow-y: auto; padding: 18px 22px; animation-name: fade; }
+  .home h1 { font-size: 30px; margin: 4px 0 8px; }
+  .home p.lead { font-size: 14px; margin-bottom: 12px; }
 }
