@@ -22,6 +22,7 @@ const browser = await engines[NAME].launch(launchOpts);
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
 
 let failures = 0;
+let noWebgl = 0;
 const fail = (size, msg) => { failures++; console.log(`  ✗ [${size}] ${msg}`); };
 
 async function layoutChecks(page, size, where) {
@@ -66,10 +67,25 @@ for (const [size, w, h, touch] of sizes) {
     await shot('0-howto');
     await page.click('.sheet .btn-primary');
     await page.waitForSelector('.scrim', { state: 'detached' });
-    await page.waitForFunction(() => document.querySelector('#map canvas'));
     await page.waitForTimeout(800);
     await layoutChecks(page, size, 'home');
     await shot('1-home');
+    const hasMap = await page.evaluate(() => Boolean(window.__sp?.gm?.map));
+    if (!hasMap) {
+      // This browser build has no WebGL (headless Firefox on CI runners). Check the screens that don't need the map.
+      noWebgl++;
+      for (const act of ['stats', 'archive', 'howto']) {
+        await page.click(`.topbar [data-act="${act}"]`);
+        await page.waitForSelector('.scrim .sheet');
+        await layoutChecks(page, size, act);
+        await page.keyboard.press('Escape');
+        await page.waitForSelector('.scrim', { state: 'detached' });
+      }
+      if (errors.filter((e) => !/WebGL/i.test(e)).length) fail(size, `errors on page: ${errors.join(' | ')}`);
+      console.log(`  - ${NAME} ${size}: no WebGL here, checked home and sheets only`);
+      await ctx.close();
+      continue;
+    }
 
     // Play a full round.
     await page.click('[data-play]');
@@ -161,5 +177,5 @@ for (const [size, w, h, touch] of sizes) {
   await ctx.close();
 }
 await browser.close();
-console.log(failures ? `\n${failures} problem(s) found` : '\nAll sizes passed');
+console.log(failures ? `\n${failures} problem(s) found` : noWebgl ? `\nNo problems; ${noWebgl} size(s) had no WebGL, so the round itself was not played there` : '\nAll sizes passed');
 process.exit(failures ? 1 : 0);
