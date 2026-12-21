@@ -17,24 +17,30 @@ jobs:
       - run: npm test
       - run: npm run build
   browsers:
-    # Plays a full round on 13 screen sizes in Chromium, Firefox and WebKit (Safari's engine).
+    # Plays a full round on 13 screen sizes in Chromium, Firefox and WebKit (Safari's engine),
+    # on Linux and on Mac (the Mac runners can draw the map in Firefox too).
     needs: test
-    runs-on: ubuntu-latest
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
+        os: [ubuntu-latest]
         browser: [chromium, firefox, webkit]
+        include:
+          - { os: macos-latest, browser: webkit }
+          - { os: macos-latest, browser: firefox }
+          - { os: macos-latest, browser: chromium }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - run: npx playwright-core install --with-deps ${{ matrix.browser }}
+      - run: npx playwright-core install ${{ runner.os == 'Linux' && '--with-deps' || '' }} ${{ matrix.browser }}
       - run: npm run build
       - name: Start preview server
         run: |
-          LAUNCH_DATE=$(date -u -d '-12 days' +%F) STRIPE_SECRET_KEY=sk_test_fake STRIPE_PRICE_MONTHLY=price_m STRIPE_PRICE_YEARLY=price_y TRIAL_DAYS=7 TOKEN_SECRET=e2e-secret npx vite preview --port 4173 --strictPort &
+          LAUNCH_DATE=$(node -e "console.log(new Date(Date.now()-12*864e5).toISOString().slice(0,10))") STRIPE_SECRET_KEY=sk_test_fake STRIPE_PRICE_MONTHLY=price_m STRIPE_PRICE_YEARLY=price_y TRIAL_DAYS=7 TOKEN_SECRET=e2e-secret npx vite preview --port 4173 --strictPort &
           npx --yes wait-on http://localhost:4173
       - name: Play a round on every screen size
         run: |
@@ -43,6 +49,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: screens-${{ matrix.browser }}
+          name: screens-${{ matrix.os }}-${{ matrix.browser }}
           path: shots
           retention-days: 7
