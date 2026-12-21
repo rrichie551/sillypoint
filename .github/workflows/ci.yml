@@ -42,4 +42,7 @@ jobs:
           BROWSER=${{ matrix.browser }} SHOTS=shots node tests/e2e/run.mjs
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: screens-${{ matrix.browser }}, path: shots, retention-days: 7 }
+        with:
+          name: screens-${{ matrix.browser }}
+          path: shots
+          retention-days: 7
