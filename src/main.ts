@@ -359,6 +359,11 @@ async function share(p: Play) {
 }
 
 // ---------------------------------------------------------------- boot
+function noMap(): GameMap {
+  const nop = () => {};
+  return { map: null as any, ready: Promise.resolve(), onTap: nop, spin: nop, overview: nop, layout: nop, reveal: nop, clear: nop, zoomBy: nop };
+}
+
 async function handleReturn() {
   const q = new URLSearchParams(location.search);
   const clean = () => history.replaceState(null, '', location.pathname);
@@ -379,7 +384,14 @@ async function handleReturn() {
 }
 
 async function boot() {
-  gm = createMap(document.getElementById('map')!);
+  try {
+    gm = createMap(document.getElementById('map')!);
+  } catch (e) {
+    // No WebGL (very old browser or hardware acceleration off): keep the app usable and say why.
+    console.warn(e);
+    gm = noMap();
+    setTimeout(() => toast('Your browser could not draw the map. Turn on hardware acceleration or try another browser.'), 1200);
+  }
   (window as any).__sp = { gm, store };
   try { config = await api.config(); } catch { /* offline: keep defaults */ }
   await handleReturn();

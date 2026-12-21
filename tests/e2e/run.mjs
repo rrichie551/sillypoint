@@ -16,7 +16,8 @@ const sizes = [
 const only = process.env.SIZES ? process.env.SIZES.split(',') : null;
 const launchOpts = NAME === 'chromium' && process.env.E2E_CHROMIUM
   ? { executablePath: process.env.E2E_CHROMIUM, args: (process.env.E2E_CHROMIUM_ARGS || '').split(' ').filter(Boolean) }
-  : NAME === 'chromium' ? { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] } : {};
+  : NAME === 'chromium' ? { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }
+  : NAME === 'firefox' ? { firefoxUserPrefs: { 'webgl.force-enabled': true, 'webgl.disabled': false, 'webgl.enable-webgl2': true } } : {};
 const browser = await engines[NAME].launch(launchOpts);
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
 
@@ -154,7 +155,7 @@ for (const [size, w, h, touch] of sizes) {
     if (errors.length) fail(size, `errors on page: ${errors.slice(0, 3).join(' | ')}`);
     console.log(`  ${failures ? '·' : '✓'} ${NAME} ${size} ${w}x${h}`);
   } catch (e) {
-    fail(size, `crashed: ${e.message.split('\n').slice(0, 3).join(' ')}`);
+    fail(size, `crashed: ${e.message.split('\n').slice(0, 3).join(' ')}${errors.length ? ` | page errors: ${errors.slice(0, 3).join(' | ')}` : ''}`);
     await shot('crash');
   }
   await ctx.close();
